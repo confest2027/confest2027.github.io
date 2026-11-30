@@ -221,7 +221,7 @@ a:focus {
 
 /* Concurrent Journeys in capitals, like the other event names in the nav
    (see .event-name). Matched by href so the header snippet stays unchanged. */
-.site-nav a[href$="annalucafest/index.html"] {
+.site-nav a[href$="concurrentjourneys/index.html"] {
   text-transform: uppercase;
 }
 
@@ -648,7 +648,7 @@ tbody th {
   border: 1px solid var(--gray-3);
 }
 
-.sc-bar--annalucafest {
+.sc-bar--concurrentjourneys {
   grid-column: 1 / span 2;
   grid-row: 2 / span 2;
   background: #fff;
