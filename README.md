@@ -32,8 +32,10 @@ Branching and publishing protocol: see [AGENTS.md](AGENTS.md).
     │   └── index.html          CONCUR 2027 mini-site (self-contained)
     ├── qest-formats/
     │   └── index.html          QEST+FORMATS 2027 mini-site (structural mirror of concur/)
-    ├── annalucafest/
+    ├── concurrentjourneys/
     │   └── index.html          Concurrent Journeys (4–5 September) page
+    ├── annalucafest/
+    │   └── index.html          Redirect to concurrentjourneys/ (former public URL; keep)
     ├── workshops/
     │   ├── index.html          Workshop list + Call for Workshops
     │   └── _template.html      Skeleton for hosted workshops (never linked)
@@ -66,7 +68,7 @@ Branching and publishing protocol: see [AGENTS.md](AGENTS.md).
    `index.html`, `registration.html`, `program.html`, `speakers.html`,
    `organization.html`, `code-of-conduct.html`, `venue.html`, `travel.html`,
    `accommodation.html`, `concur/index.html`, `qest-formats/index.html`,
-   `annalucafest/index.html`,
+   `concurrentjourneys/index.html`,
    `workshops/index.html`, `workshops/_template.html`, and any
    `workshops/<slug>/index.html`.
 
