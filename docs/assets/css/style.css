@@ -588,10 +588,11 @@ tbody th {
    placement mirrors the event's days. Row 1 is the day header; the
    Concurrent Journeys bar (Sat–Sun) and the two workshop bars span rows 2–3
    so the main conferences sit between them, and the evening items
-   (reception, social activity) sit on row 4. On narrow
-   screens the bars stack in document order and the day-header row
-   (aria-hidden in the HTML) is hidden — each bar carries its own dates
-   in .sc-dates. */
+   (reception, social activity, football game) sit on row 4. Each bar
+   carries its own dates in .sc-dates: hidden on wide screens, where the
+   day header already says them (kept for screen readers, since the header
+   is aria-hidden), and shown on narrow screens, where the bars stack in
+   document order and the day-header row is hidden. */
 .schedule-chart {
   display: grid;
   grid-template-columns: repeat(8, 1fr);
@@ -614,10 +615,13 @@ tbody th {
 }
 
 .schedule-chart .sc-dates {
-  display: block;
-  font-size: 0.85em;
-  font-weight: 400;
-  opacity: 0.85;
+  /* Visually hidden, still read aloud. Shown again in the narrow layout. */
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
 }
 
 .sc-bar--concur {
@@ -641,11 +645,19 @@ tbody th {
   border: 1px solid var(--gray-3);
 }
 
-.sc-bar--social {
-  grid-column: 5;
+.sc-bar--social,
+.sc-bar--football {
   grid-row: 4;
   background: var(--gray-1);
   border: 1px solid var(--gray-3);
+}
+
+.sc-bar--social {
+  grid-column: 5;
+}
+
+.sc-bar--football {
+  grid-column: 6;
 }
 
 .sc-bar--concurrentjourneys {
@@ -694,6 +706,18 @@ tbody th {
   .schedule-chart .sc-bar {
     grid-column: auto;
     grid-row: auto;
+  }
+  .schedule-chart .sc-dates {
+    position: static;
+    width: auto;
+    height: auto;
+    overflow: visible;
+    clip-path: none;
+    white-space: normal;
+    display: block;
+    font-size: 0.85em;
+    font-weight: 400;
+    opacity: 0.85;
   }
 }
 
