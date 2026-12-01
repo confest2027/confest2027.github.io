@@ -82,16 +82,25 @@ Branching and publishing protocol: see [AGENTS.md](AGENTS.md).
    grep -rn 'class="tbd"' docs --include='*.html'
    ```
 
-4. **Organizer entry format.** Every organizer/committee entry, everywhere, is
-   exactly:
+4. **Organizer entry format.** Every organizer/committee entry, everywhere, is:
 
    ```
-   Name (Affiliation, Country) - Role
+   Name (Affiliation, Country)
    ```
 
-   e.g. `Mirco Tribastone (IMT School for Advanced Studies Lucca, Italy) - General Chair`.
-   The name may be hyperlinked to a homepage. Unfilled roles render the literal
-   template: `<li class="tbd">TBD (TBD, TBD) - Role</li>`.
+   followed by ` - Role` (hyphen-minus with spaces around it) **only when the
+   heading above does not already say the role**. Under "Steering committee"
+   or "General Chair" the role is left out; under a mixed heading such as
+   "Local Organization", or in a list without a role heading (the homepage,
+   the code of conduct), it is kept:
+
+   - `Luca Aceto (Reykjavik University, Iceland)` under *Steering committee*
+   - `Emilio Incerto (IMT School for Advanced Studies Lucca, Italy) - Web Chair`
+     under *Local Organization*
+
+   The name may be hyperlinked to a homepage. Unfilled entries render the
+   literal template `<li class="tbd">TBD (TBD, TBD)</li>`, plus ` - Role` under
+   the same condition.
 
 5. **Slugs.** All folder names, anchors, and ids are lowercase ASCII with
    hyphens (`jane-doe`, `qest-formats`, `#important-dates`). No dots,
