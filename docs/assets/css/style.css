@@ -553,7 +553,6 @@ tbody tr:nth-child(even) {
 
 /* Row-header cells in body (e.g. fee-matrix row labels) */
 tbody th {
-  background: var(--gray-1);
   font-weight: 600;
 }
 
